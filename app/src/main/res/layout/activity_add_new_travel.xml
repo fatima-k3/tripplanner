@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/orange_red_light"
+    tools:context=".AddNewTrip">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="30dp"
+        android:layout_marginBottom="90dp"
+        android:layout_marginStart="20dp"
+        app:cardCornerRadius="30dp"
+        app:cardElevation="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_gravity="center_horizontal"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="سفر جدید"
+                android:textSize="24dp"
+                android:textAlignment="center"
+                android:textColor="@color/orange_red_dark"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:id="@+id/uploadOrigin"
+                android:layout_marginTop="20dp"
+                android:padding="16dp"
+                android:hint="مبدا را وارد کنید"
+                android:gravity="start|center_vertical"
+                android:textColor="@color/black"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:id="@+id/uploadDestination"
+                android:layout_marginTop="30dp"
+                android:padding="16dp"
+                android:hint="مقصد را وارد کنید"
+                android:gravity="start|center_vertical"
+                android:textColor="@color/black"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="تاریخ شروع:"
+                android:textSize="19sp"
+                android:textColor="@color/black"
+                android:layout_marginTop="30dp"/>
+
+            <Button
+                android:id="@+id/startDatePicker"
+                android:layout_width="220dp"
+                android:layout_height="wrap_content"
+                android:text="jan 01 2025"
+                android:textSize="15sp"
+                android:textColor="@color/orange_red_dark"
+                style="@style/Widget.AppCompat.Spinner"
+                android:gravity="center"
+                android:onClick="openDatePicker"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="تاریخ پایان سفر:"
+                android:textSize="19sp"
+                android:textColor="@color/black"
+                android:layout_marginTop="30dp"/>
+
+            <Button
+                android:id="@+id/endDatePicker"
+                android:layout_width="220dp"
+                android:layout_height="wrap_content"
+                android:text="jan 01 2025"
+                android:textSize="15sp"
+                android:textColor="@color/orange_red_dark"
+                style="@style/Widget.AppCompat.Spinner"
+                android:gravity="center"
+                android:onClick="openDatePicker"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ساعت حرکت:"
+                android:textSize="19sp"
+                android:textColor="@color/black"
+                android:layout_marginTop="30dp"/>
+
+            <Button
+                android:id="@+id/moveTime"
+                android:layout_width="220dp"
+                android:layout_height="wrap_content"
+                android:text="ساعت رو انتخاب کنید"
+                android:textSize="15sp"
+                android:textColor="@color/orange_red_dark"
+                style="@style/Widget.AppCompat.Spinner"
+                android:gravity="center"
+                android:onClick="popTimePicker"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:id="@+id/transportation"
+                android:layout_marginTop="20dp"
+                android:padding="16dp"
+                android:hint="با چی میخوای سفر کنی؟"
+                android:gravity="start|center_vertical"
+                android:textColor="@color/black"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:id="@+id/tripReson"
+                android:layout_marginTop="20dp"
+                android:padding="16dp"
+                android:hint="دلیل سفر"
+                android:gravity="start|center_vertical"
+                android:textColor="@color/black"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:id="@+id/placeToStayAddress"
+                android:layout_marginTop="20dp"
+                android:padding="16dp"
+                android:hint="مکان هتل"
+                android:gravity="start|center_vertical"
+                android:textColor="@color/black"/>
+
+            <Button
+                android:id="@+id/saveTripButton"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="ذخیره"
+                android:textSize="18sp"
+                android:layout_marginTop="20dp"
+                app:cornerRadius = "20dp"
+                android:layout_marginBottom="70dp"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+</ScrollView>
